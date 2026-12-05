@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oscar Ismael Yemha · Full Stack Developer</title>
+<meta name="description" content="Portfolio of Oscar Ismael Yemha, junior full stack developer in Buenos Aires: TypeScript, React, Node.js, C# and .NET, PostgreSQL and Python.">
+<meta property="og:title" content="Oscar Ismael Yemha · Full Stack Developer">
+<meta property="og:description" content="Portfolio of Oscar Ismael Yemha, junior full stack developer in Buenos Aires: TypeScript, React, Node.js, C# and .NET, PostgreSQL and Python.">
+<meta property="og:image" content="https://oscaryemha.github.io/portfolio/assets/electrhogar-poster.jpg">
+<link rel="alternate" hreflang="es" href="https://oscaryemha.github.io/portfolio/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23173B30'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23ECEFE8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Young+Serif&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bellows:#173B30; --bellows-deep:#0F2A22; --pearl:#ECEFE8; --pearl-dim:#B9C4BC;
+  --brass:#D4A64A; --brass-soft:#E9CC8C; --ebony:#0A1612;
+  --serif:'Young Serif', Georgia, serif; --sans:'Figtree', system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bellows);color:var(--pearl);font:400 1.0625rem/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--brass-soft);text-underline-offset:.18em}
+a:hover{color:var(--pearl)}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:2px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--pearl);color:var(--ebony);padding:.5rem 1rem;z-index:9}
+
+/* top bar */
+.bar{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0}
+.bar .mark{font-family:var(--serif);font-size:1.15rem;color:var(--pearl);text-decoration:none}
+.bar nav{display:flex;gap:1.5rem;font-size:.95rem}
+.bar nav a{color:var(--pearl-dim);text-decoration:none}
+.bar nav a:hover{color:var(--pearl)}
+
+/* hero */
+.hero{padding:4.5rem 0 4rem;display:grid;grid-template-columns:minmax(0,1fr);gap:2rem}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.9rem,8.5vw,6.4rem);line-height:.98;letter-spacing:-.01em;margin:0}
+.hero h1 span{display:block}
+.hero .role{font-size:1.25rem;color:var(--brass-soft);margin:0}
+.hero .lede{max-width:38rem;color:var(--pearl-dim);margin:0}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem 1.25rem;align-items:center;margin-top:.5rem}
+.btn{display:inline-block;background:var(--brass);color:var(--ebony);text-decoration:none;font-weight:600;padding:.8rem 1.4rem;border-radius:999px}
+.btn:hover{background:var(--brass-soft);color:var(--ebony)}
+.actions .plain{color:var(--pearl);}
+
+/* buttons row: bandoneon keys */
+.keys{display:flex;gap:.55rem;margin-top:1.25rem}
+.keys i{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0,#E4E2DA 45%,#A9A79E 100%);box-shadow:0 1px 0 rgba(0,0,0,.35)}
+
+/* section heads */
+section{padding:3.5rem 0}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,4.5vw,2.8rem);margin:0 0 .4rem}
+.note{color:var(--pearl-dim);margin:0 0 2rem;font-size:.98rem}
+
+/* the bellows */
+.bellows{border-top:1px solid rgba(236,239,232,.18)}
+.fold{border-bottom:1px solid rgba(236,239,232,.18);position:relative}
+.fold::before{content:"";position:absolute;left:0;right:0;top:-1px;height:10px;pointer-events:none;
+  background:linear-gradient(135deg,transparent 50%,rgba(15,42,34,.55) 50%) 0 0/20px 10px repeat-x,
+             linear-gradient(225deg,transparent 50%,rgba(15,42,34,.55) 50%) 0 0/20px 10px repeat-x;opacity:0;transition:opacity .3s}
+.fold.open::before{opacity:1}
+.fold > h3{margin:0}
+.fold button.head{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.25rem 1.5rem;align-items:baseline;padding:1.6rem 0}
+.fold .name{font-family:var(--serif);font-size:clamp(1.6rem,3.4vw,2.3rem);line-height:1.1;color:var(--pearl)}
+.fold .kind{grid-column:1;font-size:.95rem;color:var(--pearl-dim)}
+.fold .toggle{grid-row:1/3;grid-column:2;align-self:center;width:2.6rem;height:2.6rem;border-radius:50%;border:1px solid rgba(236,239,232,.35);display:grid;place-items:center;transition:transform .35s ease,background .2s}
+.fold .toggle::before{content:"";width:12px;height:12px;border-right:2px solid var(--pearl);border-bottom:2px solid var(--pearl);transform:translateY(-3px) rotate(45deg)}
+.fold button.head:hover .toggle{background:rgba(236,239,232,.08)}
+.fold.open .toggle{transform:rotate(180deg);background:var(--brass);border-color:var(--brass)}
+.fold.open .toggle::before{border-color:var(--ebony)}
+.fold .body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.2,.7,.2,1)}
+.fold.open .body{grid-template-rows:1fr}
+.fold .inner{overflow:hidden}
+@media (prefers-reduced-motion:reduce){.fold .body,.fold .toggle,.fold::before{transition:none}}
+.panel{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:2.5rem;padding:0 0 2.5rem;align-items:start}
+.panel .line{font-size:1.2rem;color:var(--pearl);margin:0 0 1rem;max-width:34rem}
+.panel ul{margin:0 0 1.25rem;padding-left:1.1rem;color:var(--pearl-dim);max-width:36rem}
+.panel li{margin:.35rem 0}
+.panel li::marker{color:var(--brass)}
+.stack{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1.4rem;padding:0;list-style:none}
+.stack li{font-size:.85rem;padding:.2rem .65rem;border-radius:999px;background:rgba(236,239,232,.09);color:var(--pearl)}
+.links{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem}
+.links a{font-weight:600}
+.media{margin:0;justify-self:center;width:100%}
+.media video,.media img{display:block;width:100%;height:auto;background:var(--bellows-deep)}
+.media.phone{max-width:250px;padding:10px;border-radius:34px;background:var(--ebony);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.media.phone video{border-radius:24px}
+.media.window,.media.wide{border-radius:10px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35);border:1px solid rgba(236,239,232,.15)}
+.media.window{max-width:420px}
+
+/* experience & education */
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3rem}
+.entry{padding:1.1rem 0;border-top:1px solid rgba(236,239,232,.18)}
+.entry h3{font-family:var(--sans);font-weight:600;font-size:1.08rem;margin:0}
+.entry .where{color:var(--brass-soft);margin:.1rem 0 0;font-size:.97rem}
+.entry .when{color:var(--pearl-dim);font-size:.9rem;margin:.1rem 0 0}
+.entry p.text{color:var(--pearl-dim);margin:.5rem 0 0;max-width:34rem}
+.langs{margin-top:1.4rem;color:var(--pearl)}
+
+/* contact */
+.contact{background:var(--pearl);color:var(--ebony);border-radius:28px;padding:3rem;margin:2rem 0 3rem}
+.contact h2{color:var(--ebony)}
+.contact p{max-width:34rem;margin:0 0 1.5rem;color:#2B3A33}
+.contact .mail{font-family:var(--serif);font-size:clamp(1.4rem,4vw,2.4rem);color:var(--bellows);text-decoration:none;word-break:break-word}
+.contact .mail:hover{text-decoration:underline}
+.contact .more{display:flex;gap:1.5rem;margin-top:1.5rem;flex-wrap:wrap}
+.contact .more a{color:var(--bellows);font-weight:600}
+footer{color:var(--pearl-dim);font-size:.88rem;padding:0 0 2.5rem}
+
+@media (max-width:800px){
+  .panel,.cols{grid-template-columns:minmax(0,1fr)}
+  .media{order:-1}
+  .hero{padding:2.5rem 0 3rem}
+  .bar nav a.hide-sm{display:none}
+  .contact{padding:2rem 1.5rem}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="bar">
+  <a class="mark" href="#top">Oscar Yemha</a>
+  <nav aria-label="Main">
+    <a class="hide-sm" href="#proyectos">Projects</a>
+    <a class="hide-sm" href="#experiencia">Experience</a>
+    <a href="#contacto">Contact</a>
+    <a href="../" hreflang="es">Español</a>
+  </nav>
+</header>
+<main id="main">
+<section class="hero" id="top" aria-labelledby="nombre">
+  <h1 id="nombre"><span>Oscar Ismael</span><span>Yemha</span></h1>
+  <p class="role">Junior full stack developer in Buenos Aires</p>
+  <p class="lede">I build web, mobile and desktop apps with TypeScript, React, Node.js, C# and .NET. Before I started coding, and still today, I play the bandoneon: that's where my discipline, teamwork and habit of rehearsing until it works come from.</p>
+  <div class="actions">
+    <a class="btn" href="../cv/CV_Oscar_Ismael_Yemha_EN.pdf" download>Download CV</a>
+    <a class="plain" href="../cv/CV_Oscar_Ismael_Yemha_ES.pdf" download>CV in Spanish</a>
+    <a class="plain" href="https://github.com/OscarYemha" target="_blank" rel="noopener">GitHub</a>
+    <a class="plain" href="https://www.linkedin.com/in/oscarismaelyemha" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  <div class="keys" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</section>
+
+<section id="proyectos" aria-labelledby="h-proyectos">
+  <h2 id="h-proyectos">Projects</h2>
+  <p class="note">Tap a project to open it, like a bellows.</p>
+  <div class="bellows">
+  <div class="fold open" id="buscafe">
+    <h3><button class="head" aria-controls="buscafe-body">
+      <span class="name">BusCafé</span><span class="kind">Full stack mobile app, in development</span><span class="toggle" aria-hidden="true"></span>
+    </button></h3>
+    <div class="body" id="buscafe-body"><div class="inner"><div class="panel">
+      <div>
+        <p class="line">Find cafés based on what you want to do: work, study or go on a date.</p>
+        <ul><li>Search by name or proximity with Google Places data, a map, distance and filters by purpose of the visit.</li><li>REST API with Express 5 and TypeScript: JWT sign-up, email verification and password reset.</li><li>Reviews rated by coffee, food, service, comfort and noise, feeding a ranking covered by tests.</li></ul>
+        <ul class="stack" aria-label="Stack"><li>TypeScript</li><li>React Native</li><li>Expo</li><li>Node.js</li><li>Express</li><li>Prisma</li><li>PostgreSQL</li><li>vitest</li></ul>
+        <div class="links"><a href="https://github.com/OscarYemha/buscafe-mobile" target="_blank" rel="noopener">View the code</a></div>
+      </div>
+      <figure class="media phone"><video src="../assets/buscafe.mp4" poster="../assets/buscafe-poster.jpg" muted loop playsinline preload="none" controls aria-label="Demo video of BusCafé"></video></figure>
+    </div></div></div>
+  </div>
+  <div class="fold" id="milongaapp">
+    <h3><button class="head" aria-controls="milongaapp-body">
+      <span class="name">MilongaApp</span><span class="kind">Desktop application</span><span class="toggle" aria-hidden="true"></span>
+    </button></h3>
+    <div class="body" id="milongaapp-body"><div class="inner"><div class="panel">
+      <div>
+        <p class="line">The Buenos Aires milonga (tango dance) schedule, filtered by neighborhood, classes and distance.</p>
+        <ul><li>Automated, asynchronous extraction from a dynamic site, with progressive loading, caching and retries.</li><li>xUnit tests against real HTML from the site and GitHub Actions CI on every change.</li><li>Every version publishes itself as a Windows download, nothing else to install.</li></ul>
+        <ul class="stack" aria-label="Stack"><li>C#</li><li>.NET 8</li><li>Windows Forms</li><li>Playwright</li><li>HtmlAgilityPack</li><li>xUnit</li><li>GitHub Actions</li></ul>
+        <div class="links"><a href="https://github.com/OscarYemha/ProyectoMilongasBsAs" target="_blank" rel="noopener">View the code</a><a href="https://github.com/OscarYemha/ProyectoMilongasBsAs/releases/latest" target="_blank" rel="noopener">Download for Windows</a></div>
+      </div>
+      <figure class="media window"><img src="../assets/milongaapp.png" loading="lazy" alt="Screenshot of MilongaApp"></figure>
+    </div></div></div>
+  </div>
+  <div class="fold" id="analisis">
+    <h3><button class="head" aria-controls="analisis-body">
+      <span class="name">Sales analysis</span><span class="kind">Data project, UAI 2026</span><span class="toggle" aria-hidden="true"></span>
+    </button></h3>
+    <div class="body" id="analisis-body"><div class="inner"><div class="panel">
+      <div>
+        <p class="line">3,035 sales, 567 customers and 90 campaigns: from raw data to business recommendations.</p>
+        <ul><li>Cleaning with pandas: duplicates, incomplete records and types. Removing 35 duplicates changed the best month of the year.</li><li>Exploratory analysis by category, month and quarter, and price versus quantity.</li><li>Interactive Plotly dashboard published online, plus a findings presentation.</li></ul>
+        <ul class="stack" aria-label="Stack"><li>Python</li><li>pandas</li><li>Matplotlib</li><li>Seaborn</li><li>Plotly</li></ul>
+        <div class="links"><a href="https://oscaryemha.github.io/analisis-ventas-python/" target="_blank" rel="noopener">Open the live dashboard</a><a href="https://github.com/OscarYemha/analisis-ventas-python" target="_blank" rel="noopener">View the code</a></div>
+      </div>
+      <figure class="media wide"><img src="../assets/analisis-ventas.png" loading="lazy" alt="Screenshot of Sales analysis"></figure>
+    </div></div></div>
+  </div>
+  <div class="fold" id="electrhogar">
+    <h3><button class="head" aria-controls="electrhogar-body">
+      <span class="name">ElectrHogar</span><span class="kind">Full stack e-commerce</span><span class="toggle" aria-hidden="true"></span>
+    </button></h3>
+    <div class="body" id="electrhogar-body"><div class="inner"><div class="panel">
+      <div>
+        <p class="line">Home appliance store with cart, checkout and an admin panel.</p>
+        <ul><li>Catalog with search and categories, cart and simulated checkout with an email receipt.</li><li>Passport login, server-side sessions and a role-based admin panel.</li><li>Plataforma 5 bootcamp project, later extended with basic security and demo data.</li></ul>
+        <ul class="stack" aria-label="Stack"><li>JavaScript</li><li>React</li><li>Redux</li><li>Node.js</li><li>Express</li><li>Sequelize</li><li>PostgreSQL</li></ul>
+        <div class="links"><a href="https://github.com/OscarYemha/ElectrHogar" target="_blank" rel="noopener">View the code</a></div>
+      </div>
+      <figure class="media wide"><video src="../assets/electrhogar.mp4" poster="../assets/electrhogar-poster.jpg" muted loop playsinline preload="none" controls aria-label="Demo video of ElectrHogar"></video></figure>
+    </div></div></div>
+  </div>
+  </div>
+</section>
+
+<section id="experiencia" aria-labelledby="h-exp">
+  <div class="cols">
+    <div><h2 id="h-exp">Experience</h2><div class="entry"><h3>Junior Full Stack Developer</h3><p class="where">Hello Auto · Spain, remote</p><p class="when">May – Nov 2021</p><p class="text">Features for CRM and ERP platforms with React, Node.js, Express and SQL, in a remote team using Git and Azure.</p></div><div class="entry"><h3>Bandoneon player</h3><p class="where">La Juan D'Arienzo, La Ventana and Gala Tango</p><p class="when">2014 – present</p><p class="text">I currently play with La Juan D'Arienzo, touring internationally with them for several years, Japan included. I spent 10 years between La Ventana and Gala Tango, two of them as musical director of La Ventana. I played at Madero Tango, Café de los Angelitos, Rojo Tango and Esquina Homero Manzi, and toured with Siempre Tango, Sans Souci and Pablo Valle Sexteto.</p></div></div>
+    <div><h2>Education</h2><div class="entry"><h3>Programming Analyst</h3><p class="where">Universidad Abierta Interamericana (UAI)</p><p class="when">2025 – present</p></div><div class="entry"><h3>Full Stack Coding Bootcamp</h3><p class="where">Plataforma 5</p><p class="when">2020</p></div><div class="entry"><h3>Data Analytics with Python and Business Intelligence</h3><p class="where">Talento Tech, Buenos Aires City</p><p class="when">2025 – 2026</p></div><p class="langs">Spanish (native) · English C1 · Italian C1</p></div>
+  </div>
+</section>
+
+<section class="contact" id="contacto" aria-labelledby="h-contacto">
+  <h2 id="h-contacto">Contact</h2>
+  <p>I'm looking for my next development or data team, remote or hybrid in Buenos Aires. Drop me a line.</p>
+  <a class="mail" href="mailto:oscaryemha@gmail.com">oscaryemha@gmail.com</a>
+  <div class="more">
+    <a href="https://www.linkedin.com/in/oscarismaelyemha" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/OscarYemha" target="_blank" rel="noopener">GitHub</a>
+    <a href="../cv/CV_Oscar_Ismael_Yemha_EN.pdf" download>Download CV</a>
+  </div>
+</section>
+</main>
+<footer>Published with GitHub Pages.</footer>
+</div>
+<script>
+document.querySelectorAll('.fold').forEach(function(fold){
+  var btn = fold.querySelector('button.head');
+  var vid = fold.querySelector('video');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function sync(){
+    var open = fold.classList.contains('open');
+    btn.setAttribute('aria-expanded', open);
+    fold.querySelector('.body').inert = !open;
+    if(vid){ if(open && !reduce){ vid.play().catch(function(){}); } else { vid.pause(); } }
+  }
+  btn.addEventListener('click', function(){ fold.classList.toggle('open'); sync(); });
+  sync();
+});
+</script>
+</body>
+</html>
